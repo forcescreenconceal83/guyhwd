@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+"""invest · 个人投研与决策支持平台（决策支持，非自动交易）。"""
+
+__version__ = "0.1.0"
