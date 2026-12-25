@@ -4,7 +4,7 @@ version = "0.6.0"
 description = "个人投研与决策支持平台（决策支持，非自动交易）"
 requires-python = ">=3.10"
 dependencies = [
-    "akshare>=1.14.0",
+    "akshare>=1.18.88",
     "fastapi>=0.141.1",
     "jinja2>=3.1.6",
     "markdown>=3.10.3",
